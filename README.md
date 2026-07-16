@@ -123,7 +123,7 @@ Resources
 
 📄 Full Technical Report
 
-💼 LinkedIn Post: [Add link here]
+💼 LinkedIn Post: https://lnkd.in/p/dkU6asBa
 
 Future Improvements
 

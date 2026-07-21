@@ -12,21 +12,6 @@ This repository documents my work as a Blue Team / SOC Analyst Intern at ITSimpl
 
 This README covers Week 2, in which I deployed and configured pfSense, an open-source firewall platform, installed and configured pfBlockerNG, set up GeoIP-based country blocking, configured DNSBL for website filtering, secured administrator access to the pfSense WebGUI, and validated all firewall rules through direct testing.
 
-Table of Contents
-
-
-Week 2 – Task Brief
-Objective
-Lab Environment
-What I Implemented
-Challenges & Troubleshooting
-Tools & Technologies
-Skills Demonstrated
-Lessons Learned
-Outcome
-Resources
-Future Improvements
-
 
 Week 2 — Task Brief
 

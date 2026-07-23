@@ -128,7 +128,7 @@ By the end of Week 2, I had a fully operational pfSense firewall: WAN/LAN interf
 
 ## Resources
 
--  [Full Technical Report](#)
+-  Full Technical Report with Screenshots
 -  LinkedIn Post: (https://lnkd.in/p/dkU6asBa)
 
 ---

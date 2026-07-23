@@ -128,8 +128,8 @@ By the end of Week 2, I had a fully operational pfSense firewall: WAN/LAN interf
 
 ## Resources
 
-- 📄 [Full Technical Report](#)
-- 💼 [LinkedIn Post] (https://lnkd.in/p/dkU6asBa)
+-  [Full Technical Report](#)
+-  LinkedIn Post: (https://lnkd.in/p/dkU6asBa)
 
 ---
 
@@ -144,4 +144,3 @@ By the end of Week 2, I had a fully operational pfSense firewall: WAN/LAN interf
 ---
 
 *Part of my ongoing journey into Blue Team & SOC operations, building this repository one task at a time.*
-Duaa Bint E Adnan
